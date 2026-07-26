@@ -2,6 +2,8 @@ import Navbar from "../components/Navbar";
 import ChatBox from "../components/ChatBox";
 import FeatureCard from "../components/FeatureCard";
 import Footer from "../components/Footer";
+import AboutSection from "../components/AboutSection";
+import Testimonials from "../components/Testimonials";
 
 function Home() {
   return (
@@ -130,6 +132,9 @@ function Home() {
         </div>
 
       </section>
+      <AboutSection />
+
+      <Testimonials />
 
       <Footer />
 
